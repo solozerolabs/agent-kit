@@ -1,0 +1,20 @@
+{
+  "name": "syndai",
+  "interface": {
+    "displayName": "Syndai"
+  },
+  "plugins": [
+    {
+      "name": "syndai",
+      "source": {
+        "source": "local",
+        "path": "./plugins/syndai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

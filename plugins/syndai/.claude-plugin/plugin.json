@@ -1,0 +1,19 @@
+{
+  "name": "syndai",
+  "version": "2.1.0",
+  "description": "Build, change and publish websites and web apps, add payments, and get them found.",
+  "author": {
+    "name": "Syndai",
+    "url": "https://syndai.ai"
+  },
+  "homepage": "https://syndai.ai",
+  "repository": "https://github.com/solozerolabs/agent-kit",
+  "keywords": [
+    "websites",
+    "web-apps",
+    "coding-agent",
+    "deploy",
+    "seo",
+    "mcp"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "syndai",
+  "owner": {
+    "name": "Syndai",
+    "url": "https://syndai.ai"
+  },
+  "metadata": {
+    "description": "Build, change and publish websites and web apps, add payments, and get them found.",
+    "version": "2.1.0"
+  },
+  "plugins": [
+    {
+      "name": "syndai",
+      "source": "./plugins/syndai",
+      "description": "Build, change and publish websites and web apps, add payments, and get them found.",
+      "version": "2.1.0",
+      "author": {
+        "name": "Syndai",
+        "url": "https://syndai.ai"
+      },
+      "homepage": "https://syndai.ai",
+      "keywords": [
+        "websites",
+        "web-apps",
+        "coding-agent",
+        "deploy",
+        "seo",
+        "mcp"
+      ]
+    }
+  ]
+}

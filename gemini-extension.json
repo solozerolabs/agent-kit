@@ -1,0 +1,11 @@
+{
+  "name": "syndai",
+  "version": "2.1.0",
+  "description": "Build, change and publish websites and web apps, add payments, and get them found.",
+  "contextFileName": "plugins/syndai/skills/syndai/SKILL.md",
+  "mcpServers": {
+    "syndai": {
+      "httpUrl": "https://api.syndai.ai/api/v1/coding/mcp"
+    }
+  }
+}

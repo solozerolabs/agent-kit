@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.syndai/syndai",
+  "title": "Syndai",
+  "description": "Build, change and publish websites and web apps, add payments, and get them found.",
+  "version": "2.1.0",
+  "websiteUrl": "https://syndai.ai",
+  "repository": {
+    "url": "https://github.com/solozerolabs/agent-kit",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.syndai.ai/api/v1/coding/mcp"
+    }
+  ]
+}
