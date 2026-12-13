@@ -3,12 +3,21 @@
   "name": "ai.syndai/syndai",
   "title": "Syndai",
   "description": "Build, change and publish websites and web apps, add payments, and get them found.",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "websiteUrl": "https://syndai.ai",
   "repository": {
     "url": "https://github.com/solozerolabs/agent-kit",
     "source": "github"
   },
+  "icons": [
+    {
+      "src": "https://syndai.ai/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "syndai",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "Build, change and publish websites and web apps, add payments, and get them found.",
   "author": {
     "name": "Syndai",
