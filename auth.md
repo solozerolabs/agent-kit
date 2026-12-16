@@ -28,6 +28,8 @@ How an AI agent signs in to Syndai. Ask the person before you act for them.
 - `coding:policy:write`
 - `coding:apps:read`
 - `coding:apps:publish`
+- `coding:app-data:read`
+- `coding:app-data:manage`
 - `coding:secrets:read`
 - `coding:secrets:write`
 - `coding:tools:read`
