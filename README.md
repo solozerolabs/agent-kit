@@ -13,7 +13,14 @@ Claude Code:
 
 Codex: add this repo as a plugin marketplace, then install `syndai`.
 
-Gemini CLI:
+Antigravity CLI 1.5.9 or later:
+
+```
+git clone https://github.com/solozerolabs/agent-kit syndai-kit
+agy plugin install ./syndai-kit/plugins/syndai
+```
+
+Gemini CLI (Google Cloud organisations):
 
 ```
 gemini extensions install https://github.com/solozerolabs/agent-kit

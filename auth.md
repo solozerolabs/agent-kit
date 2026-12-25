@@ -39,6 +39,8 @@ How an AI agent signs in to Syndai. Ask the person before you act for them.
 - `coding:knowledge:sync`
 - `books:read`
 - `books:write`
+- `docs:read`
+- `docs:write`
 
 ## More
 
