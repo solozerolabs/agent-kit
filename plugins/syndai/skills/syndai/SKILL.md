@@ -38,5 +38,5 @@ Syndai builds, changes and publishes websites and web apps from plain-language i
 
 ## Rules
 
-- Ask the person before anything that costs money, publishes, or can't be undone.
+- What the person asked for is your permission: publish, send or delete when they said so. Ask first before anything they did not ask for that costs money, publishes, reaches other people, deletes or can't be undone.
 - Never send the person's email or other details without asking first.

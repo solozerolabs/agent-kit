@@ -1,6 +1,6 @@
 # Syndai auth.md
 
-How an AI agent signs in to Syndai. Ask the person before you act for them.
+How an AI agent signs in to Syndai. Act on what the person asked for.
 
 ## Sign in
 
